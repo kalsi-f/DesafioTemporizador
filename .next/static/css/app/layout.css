@@ -1,0 +1,47 @@
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./app/global.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* 🎨 Estilos globales */
+body {
+  font-size: 18px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f9e3e3, #ffecec);
+  color: #2c2c2c;
+}
+
+/* 🏷️ Título principal */
+h1 {
+  font-size: 2em;
+  margin: 30px 0 20px 0;
+  color: #4b13ab;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+/* 📦 Contenedores */
+div {
+  border: none; /* quitamos borde fuerte */
+  margin: 20px auto;
+  padding: 15px;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+/* ⏱️ Countdown */
+div h2 {
+  margin-top: 0;
+  font-size: 1.3em;
+  color: #333;
+}
+
+.countdown {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #e63946;
+}
+
+
